@@ -1,0 +1,12 @@
+### Login a user
+POST http://lb-1b14b481.elb.localhost.localstack.cloud:4004/auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+> {% client.global.set("token", response.body.token) %}
+
+###

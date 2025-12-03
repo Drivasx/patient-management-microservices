@@ -1,0 +1,12 @@
+### Update a patient
+PUT http://lb-70bfd19f.elb.localhost.localstack.cloud:4004/api/v1/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "David Rivas Benavides",
+  "email": "1david@example.com",
+  "address": "123 Main Street",
+  "dateOfBirth": "2004-12-27"
+}
+###
